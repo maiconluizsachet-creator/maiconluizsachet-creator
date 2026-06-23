@@ -1,16 +1,58 @@
-## Hi there 👋
+# Olá, eu sou Maicon Sachet 👋
 
-<!--
-**maiconluizsachet-creator/maiconluizsachet-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre Mim
 
-Here are some ideas to get you started:
+Sou Projetista Mecânico com ampla experiência no desenvolvimento de máquinas, equipamentos industriais e soluções para o agronegócio.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente atuo como CRO da SAPEM Industrial, empresa especializada na fabricação de máquinas e equipamentos para os setores industrial, agroindustrial e metalmecânico.
+
+Tenho grande interesse por inovação, automação industrial, inteligência artificial e desenvolvimento de produtos de alta performance.
+
+## Áreas de Atuação
+
+* Engenharia Mecânica
+* Desenvolvimento de Máquinas Industriais
+* Projetos Mecânicos
+* Automação Industrial
+* Inteligência Artificial
+* Agronegócio
+* Desenvolvimento de Produtos
+* Gestão Comercial e Estratégica
+
+## SAPEM Industrial
+
+A SAPEM Industrial desenvolve soluções para diversos segmentos industriais, com foco em produtividade, robustez e inovação.
+
+### Principais Produtos
+
+* Calandras de Perfis
+* Calandras de Chapas
+* Peletizadoras
+* Equipamentos para Agroindústria
+* Máquinas Especiais sob Medida
+
+🌐 Site: https://sapem.com.br
+
+## Tecnologias e Ferramentas
+
+* SolidWorks
+* AutoCAD
+* Inteligência Artificial
+* WordPress
+* Google Ads
+* SEO
+* Automação de Processos
+
+## Contato
+
+🌐 https://sapem.com.br
+
+📧 [maiconluizsachet@gmail.com](mailto:maiconluizsachet@gmail.com)
+
+📍 Capitão Leônidas Marques - Paraná - Brasil
+
+---
+
+### SAPEM Industrial
+
+**Inovando para o futuro.**
